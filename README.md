@@ -4,7 +4,7 @@ Internship Project – Cognifyz Technologies
 
  Project Overview
 
-This project is part of the **Cognifyz Technologies Data Analytics Internship Program (Level 1 & Level 2)**.
+This project is part of the Cognifyz Technologies Data Analytics Internship Program (Level 1 , Level 2 & Level 3).
 
 The objective of this project is to perform **Exploratory Data Analysis (EDA)** on a restaurant dataset containing 9,551 records and extract meaningful business insights.
 
@@ -149,7 +149,7 @@ Support business expansion decisions
 
 
 How to Run the Project
-git clone https://github.com/yourusername/restaurant-data-analysis.git
+git clone https://github.com/Deepaesh-R/restaurant-data-analysis.git
 Install Required Libraries
 pip install pandas numpy matplotlib seaborn folium
 
